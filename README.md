@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Drob99/drob99/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/Drob99/drob99/main/assets/banner-light.svg" width="100%" alt="Omar Abdalla. Probabilistic machine learning at KAUST. An animated curve narrows from a prior to a posterior as data points arrive.">
+  <img src="https://raw.githubusercontent.com/Drob99/drob99/main/assets/banner-light.svg" width="100%" alt="Omar Abdalla. Probabilistic machine learning at KAUST. A band of uncertainty narrows around data points as they arrive.">
 </picture>
 
 I am an MS/PhD student in Computer Science at KAUST, in the Bayesian Deep Learning group of Prof. Maurizio Filippone. Before that, Software Engineering at KFUPM.
 
-The curve above is how I like to think: start with a wide guess, look at data, end up a little less wrong.
+The picture above is how I like to think: start with a wide guess, look at data, end up a little less wrong.
 
 ### Now
 
@@ -17,6 +17,7 @@ Probabilistic machine learning and reinforcement learning.
 |---|---|
 | [pqn-mario](https://github.com/Drob99/pqn-mario) | A PQN agent for Super Mario Bros against a Double DQN baseline, with ablations and a held-out stage |
 | [k-shell](https://github.com/Drob99/k-shell) | A POSIX-style Unix shell in C11 with unit tests |
+| [devnotes](https://github.com/Drob99/devnotes) | My course notes, written to be read: discrete mathematics, statistics, software design and more |
 | [saudi-railway-system](https://github.com/Drob99/saudi-railway-system) | A full-stack train booking system |
 | [tazkyah](https://github.com/Drob99/tazkyah) | A bilingual course platform |
 
