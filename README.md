@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/omar-b-abdalla/omar-b-abdalla/main/assets/banner-light.svg" width="100%" alt="Omar Abdalla. Probabilistic machine learning at KAUST. A band of uncertainty narrows around data points as they arrive.">
 </picture>
 
-I am an MS/PhD student in Computer Science at KAUST, in the Bayesian Deep Learning group of Prof. Maurizio Filippone. Before that, Software Engineering at KFUPM.
+I am an MS student in Computer Science at KAUST, in the Bayesian Deep Learning group of Prof. Maurizio Filippone. Before that, Software Engineering at KFUPM.
 
 The picture above is how I like to think: start with a wide guess, look at data, end up a little less wrong.
 
@@ -17,6 +17,7 @@ Probabilistic machine learning and reinforcement learning.
 |---|---|
 | [pqn-mario](https://github.com/omar-b-abdalla/pqn-mario) | A PQN agent for Super Mario Bros against a Double DQN baseline, with ablations and a held-out stage |
 | [k-shell](https://github.com/omar-b-abdalla/k-shell) | A POSIX-style Unix shell in C11 with unit tests |
+| [ChartWise](https://github.com/omar-b-abdalla/ChartWise) | A multimodal RAG assistant over documents, charts, websites and databases; third place at the KAUST AI Summer School, in a team of four |
 | [ann-benchmark](https://github.com/omar-b-abdalla/ann-benchmark) | LSH, IVF, PQ and HNSW compared on recall against throughput on SIFT1M |
 | [skylink](https://github.com/omar-b-abdalla/skylink) | A road-inspection drone; my part is the Raspberry Pi 5 companion computer |
 | [devnotes](https://github.com/omar-b-abdalla/devnotes) | My course notes, written to be read: discrete mathematics, statistics, software design and more |
